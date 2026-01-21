@@ -1,0 +1,4 @@
+/* Hide next/prev pagination buttons */
+.pagination-nav {
+  display: none;
+}
